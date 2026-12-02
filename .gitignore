@@ -1,0 +1,37 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.local
+
+# Generated caches & temporary Harbor/git clone scratch directories
+.cache/
+work/
+jobs/
+*.log
+output/_work/
+output/validation/runs/
+# Private / internal hackathon notes
+DEMO_SCRIPT.md
+PITCH_DECK_OUTLINE.md
+AGENTS.md
+*.mp4
+*.mkv
+
+# Secrets & local environment
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/

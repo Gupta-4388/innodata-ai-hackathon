@@ -1,0 +1,34 @@
+[project]
+name = "harbor-coding-task-factory"
+version = "0.1.0"
+description = "Automated Harbor v0.25.x Coding Task Factory for Innodata AI Hackathon (Track 1: pallets/click)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0.0",
+    "pydantic>=2.7.0",
+    "harbor>=0.25.0,<0.26.0",
+    "tomli-w>=1.0.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+task-factory = "task_factory.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
